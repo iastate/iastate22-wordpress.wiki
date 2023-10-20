@@ -1,0 +1,1 @@
+Usage documentation can be found on the main website [wordpress.theme.iastate.edu](https://wordpress.theme.iastate.edu/)
